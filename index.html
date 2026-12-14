@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengcheng E · Mechanical Robotics Portfolio</title>
+<meta name="description" content="Mechanical robotics portfolio of Pengcheng E: wheel-legged robot dog, ROBOCON robots, a spherical balancing robot and the Hear the Shade makeup mirror.">
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#1b1d22;--soft:#4a4f59;--mute:#6b717c;--line:#e4e6ea;--tint:#f5f6f8;--red:#b3261e}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.62 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header{padding:64px 0 28px;border-bottom:1px solid var(--line)}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600;margin:0 0 10px}
+h1{font-size:46px;line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+.lede{font-size:18px;color:var(--soft);max-width:760px;margin:0 0 14px}
+.links{margin:0;font-size:15px}
+nav{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+nav a{color:var(--soft)}nav a b{color:var(--red);font-weight:600;margin-right:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0 8px}
+.stat{border:1px solid var(--line);padding:16px 18px}
+.stat .n{font-size:28px;font-weight:700;color:var(--red);line-height:1.15}
+.stat .t{font-size:13.5px;color:var(--soft);margin-top:4px}
+section{padding:56px 0 8px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:30px;line-height:1.2;margin:0 0 6px}
+h2 .no{color:var(--red);margin-right:12px;font-variant-numeric:tabular-nums}
+.meta{color:var(--mute);font-size:14.5px;margin:0 0 22px}
+h3{font-size:20px;margin:40px 0 10px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:20px}li{margin:0 0 7px}
+.lead{font-weight:650}
+b,strong{font-weight:650}
+.hl{color:var(--red);font-weight:650}
+.note{font-size:14px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+dl.spec{display:grid;grid-template-columns:150px 1fr;margin:0 0 18px;border-top:1px solid var(--line)}
+dl.spec dt,dl.spec dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+dl.spec dt{color:var(--mute)}
+.flow{font-size:14px;color:var(--soft);background:var(--tint);padding:10px 14px;margin:0 0 18px}
+figure{margin:0}
+.g{display:grid;gap:14px;margin:6px 0 22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.shot{background:var(--tint);border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:contain;display:block}
+.shot.wide{aspect-ratio:16/9}.shot.tall{aspect-ratio:3/4}.shot.free{aspect-ratio:auto}.shot.free img{height:auto}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:7px;line-height:1.45}
+figcaption b{color:var(--ink)}
+.hero .shot{aspect-ratio:16/10}
+video{width:100%;display:block;background:#111}
+.vids{display:grid;grid-template-columns:1fr 3.16fr;gap:14px;margin:6px 0 22px;align-items:start}
+.film{margin:6px 0 22px}
+.ver p{font-size:14px;color:var(--soft);margin:6px 0 0;line-height:1.45}
+.ver b{color:var(--ink)}
+.ver6{border-left:3px solid var(--red);padding:8px 14px;background:var(--tint);margin:0 0 8px}
+table.joints{width:100%;border-collapse:collapse;font-size:14.5px;margin:0 0 18px}
+table.joints td{border-top:1px solid var(--line);padding:8px 10px 8px 0;vertical-align:top}
+table.joints td:first-child{white-space:nowrap;color:var(--mute);width:120px}
+footer{padding:36px 0 60px;color:var(--mute);font-size:14px}
+@media (max-width:820px){
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .g3,.g4{grid-template-columns:repeat(2,1fr)}
+ .cols{grid-template-columns:1fr;gap:6px}
+}
+@media (max-width:560px){
+ h1{font-size:36px}header{padding-top:40px}
+ .g2,.g3,.g4{grid-template-columns:1fr}
+ .vids{grid-template-columns:1fr}
+ dl.spec{grid-template-columns:110px 1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Mechanical Robotics Portfolio · 2026</p>
+  <h1>Pengcheng E</h1>
+  <p class="lede">ROBOCON team captain and lead robot designer. I take robots from the rulebook to the shop floor: concept, motor selection, structure, toleranced drawings, process choice and sourcing. B.Eng. in Mechanical Design, Manufacturing &amp; Automation, Foshan University (2025–2029). Based in Shenzhen.</p>
+  <p class="links"><a href="https://github.com/songchengtie">github.com/songchengtie</a></p>
+  <nav>
+    <a href="#robocon"><b>00</b>ROBOCON</a>
+    <a href="#dog"><b>01</b>Wheel-Legged Robot Dog</a>
+    <a href="#shade"><b>02</b>Hear the Shade</a>
+    <a href="#ball"><b>03</b>Spherical Balancing Robot</a>
+    <a href="#arm"><b>04</b>Six-Axis Arm</a>
+    <a href="#tools"><b>05</b>Tools and Workflow</a>
+  </nav>
+  <div class="stats">
+    <div class="stat"><div class="n">+60%</div><div class="t">knee torque from a geared knee, same motor (design value)</div></div>
+    <div class="stat"><div class="n">14</div><div class="t">CNC-ready drawings with tolerances and fits, plus full BOM</div></div>
+    <div class="stat"><div class="n">8 in 3 wks</div><div class="t">printed enclosure builds, each assembled and tested</div></div>
+    <div class="stat"><div class="n">27.3B</div><div class="t">tokens with Claude Code and Codex agents, Jun–Dec 2026</div></div>
+  </div>
+</header>
+
+<section id="robocon">
+  <h2><span class="no">00</span>ROBOCON, Foshan University Team</h2>
+  <p class="meta">Team Captain · Main-Event Captain · Mechanical Lead</p>
+  <ul>
+    <li><span class="lead">BR robot (main event), lead designer:</span> I own the concept, motor selection and full-robot layout.</li>
+    <li><span class="lead">TR robot (main event), design authority:</span> I wrote the complete design spec and requirements and made every motor and component selection; teammates detailed the parts to my spec.</li>
+    <li><span class="lead">Quadruped (equestrian) event, 27th ROBOCON:</span> lead designer. The wheel-legged robot dog below is that robot.</li>
+    <li><span class="lead">Team:</span> 80+ members in 4 groups; led selection of 300+ recruits (under 20% kept); teach the freshman design course. Team awards at the 26th ROBOCON: National 2nd Prize (volleyball) and 3rd Prize (equestrian).</li>
+  </ul>
+</section>
+
+<section id="dog">
+  <h2><span class="no">01</span>Wheel-Legged Robot Dog</h2>
+  <p class="meta">Sole designer · 2026 – present · v6 in progress · Torques, loads and masses on this page are design values from hand calculations and SolidWorks models.</p>
+
+  <figure class="hero"><div class="shot"><img src="assets/img/dog-v5.jpg" alt="Wheel-legged robot dog v5 with two suction arms"></div>
+    <figcaption><b>v5, task configuration.</b> Detachable suction-arm modules front and rear on the v4 beam-frame body, 7075 U-shell thighs and the 25:40 geared knee.</figcaption></figure>
+
+  <div class="cols" style="margin-top:22px">
+    <dl class="spec">
+      <dt>DOF</dt><dd>16: 12 Unitree GO-M8010 joints + 4 wheel motors</dd>
+      <dt>Scale (v4)</dt><dd>983 components, ~22.4 kg; each leg 162 components, ~3.82 kg</dd>
+      <dt>Knee</dt><dd>25:40 sector gear, peak 37.9 N·m, travel 44°–142°</dd>
+      <dt>Released</dt><dd>14 drawings (12 parts + full-robot and body assemblies), full BOM, machining files</dd>
+      <dt>Tooling</dt><dd>SolidWorks + ~42,000 lines of my own Python SolidWorks API code</dd>
+    </dl>
+    <div>
+      <p class="flow">Rulebook → targets → concept → joint and motor selection → structure → hand calcs + FEA → drawings / BOM → build</p>
+      <p>I started from off-the-shelf joints, got a first version standing in CAD, and redesigned whenever a version showed me something: six versions so far, each one checked by hand calculation and FEA before release.</p>
+      <p>Every part gets its own process: <span class="hl">CNC, sheet metal or 3D printing</span>. To control cost I quote each order with <span class="hl">10+ suppliers</span>; the shops I selected are in Shenzhen, Foshan, Jiangxi and Hebei.</p>
+    </div>
+  </div>
+
+  <h3>Versions</h3>
+  <div class="g g3 ver">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/dog-v1.jpg" alt="v1"></div><p><b>v1 Baseline.</b> An open-source 12-DOF dog as the starting point, checked against the rulebook line by line.</p></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/dog-v2.jpg" alt="v2"></div><p><b>v2 Wheel-legged.</b> My own wheel modules. FEA-reinforced shank: side load 374 → 569 N for 9 g.</p></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/dog-v3.jpg" alt="v3"></div><p><b>v3 Geared knee.</b> 25:40 sector gear at the knee, +60% torque; wheel motors changed to MF9025.</p></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/dog-v3-1.jpg" alt="v3.1"></div><p><b>v3.1 7075 U-shell thigh.</b> Inner plate and 3 printed spacers merged into one machined part, ~39 g lighter per leg.</p></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/dog-v4.jpg" alt="v4"></div><p><b>v4 Beam-frame body.</b> Aluminum-tube frame with equipment in layers; legs carried over from v3.1.</p></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/arm-config.jpg" alt="v5"></div><p><b>v5 Suction arms.</b> Two detachable arm modules: on for the task event, off for the obstacle event.</p></figure>
+  </div>
+  <p class="ver6"><b>v6, in progress:</b> the machined U-shells are replaced by carbon-fiber plates cut from flat sheet.</p>
+
+  <h3>Transmission: a geared knee, +60% torque on the same motor</h3>
+  <div class="g g2">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/knee-gear.jpg" alt="Knee gear close-up"></div><figcaption>25-tooth pinion on the motor flange, 40-tooth sector gear on the new thigh pivot (stance, 82°).</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/knee-section.jpg" alt="Knee gear section"></div><figcaption>Gear layer in section: the pinion sits against the output flange; the pushrod hangs on the sector gear's crank arm.</figcaption></figure>
+  </div>
+  <div class="cols">
+    <div>
+      <p><span class="lead">Problem.</span> The knee motor drove the shank through a 1:1 parallelogram linkage, so knee torque stopped at the motor's 23.7 N·m peak. Hand calculations for trotting on wheels put the knee at about 108% of motor peak.</p>
+      <p><span class="lead">Design.</span> A 25-tooth module-2 pinion bolts straight onto the GO-M8010 output flange and drives a 40-tooth sector gear (116° sector) on a new thigh pivot. The crank moves from the motor to the sector gear, and the pushrod shortens from 200 to 135 mm.</p>
+      <p><span class="lead">Why 25 teeth.</span> The flange has a Ø20 spigot and M4 holes on a 34.5 mm PCD. A 12-tooth pinion (the Go2 approach) has a Ø19 root and cannot fit over the spigot. At 25 teeth the root is Ø45, which leaves 3 mm outside the bolt holes.</p>
+    </div>
+    <div>
+      <p><span class="lead">Why 25:40.</span> 25 + 40 = 65, the same center distance as an earlier 26:39 trial, so the shank and knee axle need zero changes. The 1.6× reduction brings trotting knee load down to about 70% of peak: <span class="hl">23.7 → 37.9 N·m</span>.</p>
+      <p><span class="lead">Trade-offs.</span> Top knee speed drops from 30.1 to 18.8 rad/s (Go2-W: 20.07), fine for wheel-legged gaits. Drivetrain loads rise 1.6× as well: about 2450 N in the pushrod, so the pushrod-end and knee bearings were upsized. An ISO 6336 bending and contact check caught weak bolt friction at the pinion (now grade 12.9 bolts), and TPU-cushioned hard stops prevent tooth skipping.</p>
+    </div>
+  </div>
+  <div class="g g3">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/knee-44.jpg" alt="Knee at 44 degrees"></div><figcaption>Fully folded, 44°.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/knee-82.jpg" alt="Knee at 82 degrees"></div><figcaption>Stance, 82°.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/knee-142.jpg" alt="Knee at 142 degrees"></div><figcaption>Fully extended, 142°. Gears stay in mesh with no interference over the full travel.</figcaption></figure>
+  </div>
+
+  <h3>Stiffness and load, worked out before building</h3>
+  <div class="g g3">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/fea-shank.jpg" alt="Shank FEA"></div><figcaption><b>Shank FEA: 374 → 569 N.</b> Linear static, 1000 N applied vertically, sideways and fore-aft at the tire contact to find what fails first. The weak spot was an R8 fillet between two plates; R25 and a smaller cutout in the inner plate raised side-load capacity by half for 9 g per leg.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/hand-calc.jpg" alt="Hand calculation of knee torque"></div><figcaption><b>Hand calcs first.</b> Knee torque from stance geometry tells whether the joint motor is enough. This calculation is what started the geared-knee redesign.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/wheel-module.jpg" alt="Wheel module section"></div><figcaption><b>Wheel module, my own design.</b> The section marks rotating and fixed parts, spigot fits and the load path through every bolt group; it is the reference for machining and assembly.</figcaption></figure>
+  </div>
+  <div class="g g2">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/frame-v4.jpg" alt="v4 frame body"></div><figcaption><b>v4 beam-frame body.</b> Aluminum tubes with battery, sensors, e-stop and onboard computer in layers, released with a tube cut list and hole table. Joint stiffness goes on a test rig next.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/drawing.jpg" alt="Engineering drawing"></div><figcaption><b>Drawings and BOM.</b> 14 drawings for v4 with tolerances and fits: 12 part drawings (cross beams, rails, posts, gussets, trays, carbon base plate) plus the full-robot and body assemblies, and the full BOM.</figcaption></figure>
+  </div>
+
+  <h3>DFM/DFA</h3>
+  <div class="cols">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/u-shell.jpg" alt="7075 U-shell thigh part"></div><figcaption>v3.1 thigh: one 7075 U-shell in place of an inner plate and 3 printed spacers.</figcaption></figure>
+    <div>
+      <ul>
+        <li><span class="lead">Fewer parts:</span> v3.1 merged the thigh's inner plate and 3 printed spacers into one 7075 U-shell, <span class="hl">~39 g lighter per leg</span>.</li>
+        <li><span class="lead">Simpler process:</span> v6 goes further and replaces the machined U-shells with <span class="hl">carbon-fiber plates</span> cut from flat sheet.</li>
+        <li><span class="lead">Fast assembly:</span> each v5 arm module goes on with <span class="hl">4 captive screws and one XT30 plug</span>. Pump, valve and pressure sensor ride on the module, so no air line crosses the interface.</li>
+        <li><span class="lead">Assembly checks in CAD:</span> every new mate is checked for dragging other parts, plus a leg-swing test, to catch assemblies that show zero errors but are under-constrained.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>v5: detachable suction-arm modules</h3>
+  <p class="note">December 2026 · modeled and assembly-checked in SolidWorks; strength check at 25 kg, drawings and a test fit are next.</p>
+  <div class="g g2">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/arm-module.jpg" alt="Arm module"></div><figcaption>Arm module: DM4310 at shoulder and elbow, STS3250 at the wrist, suction cup; pump and valve travel with the module.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/arm-interface.jpg" alt="Arm interface"></div><figcaption>Interface: the module base plate sits on the receiver blocks, located by one face and two pins.</figcaption></figure>
+  </div>
+  <ul>
+    <li><span class="lead">Why a module:</span> this season's task event carries a 200 mm box on the robot's back; the obstacle event needs no arm, and the rules allow different configurations. So the arm is one detachable module and the dog stays the same for both.</li>
+    <li><span class="lead">Joint selection:</span> upper arm 160 mm, forearm 200 mm, wrist to cup 100 mm. Halfway through the flip the elbow needs 1.48 N·m. An STS3250 servo would run at 95% of rating there, so shoulder and elbow use DM4310 motors (49%); the wrist keeps an STS3250.</li>
+    <li><span class="lead">Interface:</span> front and rear modules are identical, and the dog keeps only 8 receiver blocks.</li>
+    <li><span class="lead">Checked in the model:</span> both arms swept through 14 poses. The first sweep found an elbow stop in the wrong sector blocking the flip; moved to 137.5°, now 14/14 clear. Stowed size 753.7 × 428.1 × 555.0 mm, inside the 800 × 600 × 600 limit. 26.0 kg in task trim, 22.4 kg in obstacle trim (limit 35 kg). Wrench access 4/4, and the module lifts straight off the pins with zero interference.</li>
+    <li><span class="lead">Credit:</span> the front-and-rear arm layout follows a past champion's match video (Northeastern University); the mounts, receivers, brackets and stops are my own design.</li>
+  </ul>
+</section>
+
+<section id="shade">
+  <h2><span class="no">02</span>Hear the Shade</h2>
+  <p class="meta">L'Oréal Beauty Techathon 2026 · Team Captain · Sep – Nov 2026 · <span class="hl">Runner-up of 14 finalist teams</span>, exhibited at CIIE 2026</p>
+  <figure class="film">
+    <video controls playsinline preload="none" poster="assets/video/hear-the-shade-film.jpg"><source src="assets/video/hear-the-shade-film.mp4" type="video/mp4"></video>
+    <figcaption>Promo film, 75 s, with sound (Chinese with English subtitles).</figcaption>
+  </figure>
+  <p>An offline, voice-guided makeup mirror for visually impaired women. It names the lipstick shade, checks the lip line, and guides the fingertip to any spot that went over, by voice and wristband vibration. Voice, vision and haptics all run on the device.</p>
+  <div class="g g4">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/shell-v1.jpg" alt="Enclosure v1"></div><figcaption>v1</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/shell-v3.jpg" alt="Enclosure v3"></div><figcaption>v3</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/shell-v5.jpg" alt="Enclosure v5"></div><figcaption>v5</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/shell-v8.jpg" alt="Enclosure v8"></div><figcaption>v8, the version on stage at the final</figcaption></figure>
+  </div>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><span class="lead">Rapid builds:</span> enclosure designed in SolidWorks and printed in PETG, <span class="hl">8 builds in 3 weeks</span>. Each build was assembled and tested before the next change; the TPU strap prints without supports.</li>
+        <li><span class="lead">Packaging:</span> OAK-D-Lite depth camera, Raspberry Pi 5, microphone and speaker inside a round mirror body.</li>
+        <li><span class="lead">On-device AI:</span> 7 models offline on the Pi 5. Intent model latency 1.6 s → 227 ms per sentence (GGUF + LoRA); validation accuracy 34% → 91.5% after LoRA fine-tuning Qwen3-0.6B.</li>
+        <li><span class="lead">Working with the PCB side:</span> teammates built the 6-layer ESP32 wristband board (20 vibration motors, 50 fps, ~20 ms latency). Closed-loop guidance brings the fingertip to <span class="hl">1.5 mm in 10.8 s</span>.</li>
+      </ul>
+    </div>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/mirror-exploded.jpg" alt="Exploded view"></div><figcaption>Exploded view of the mirror.</figcaption></figure>
+  </div>
+  <div class="g g3">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/mirror.jpg" alt="Mirror render"></div><figcaption>Final mirror.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/wristband.jpg" alt="Wristband"></div><figcaption>Wireless vibration wristband (team-built board).</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/pcb-layers.jpg" alt="PCB layers"></div><figcaption>The wristband's 6-layer main board, layer by layer (team-built).</figcaption></figure>
+  </div>
+</section>
+
+<section id="ball">
+  <h2><span class="no">03</span>Spherical Self-Balancing Robot</h2>
+  <p class="meta">Structure and LQR control · Oct – Dec 2026 · Clips recorded during tuning</p>
+  <div class="vids">
+    <figure><video controls playsinline preload="none" poster="assets/video/balance-push-test.jpg"><source src="assets/video/balance-push-test.mp4" type="video/mp4"></video><figcaption>Lid off: push test.</figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="assets/video/balance-full-sphere.jpg"><source src="assets/video/balance-full-sphere.mp4" type="video/mp4"></video><figcaption>Full sphere, balancing on its own.</figcaption></figure>
+  </div>
+  <div class="cols">
+    <dl class="spec">
+      <dt>Size</dt><dd>Ø220 mm sphere, Ø140 × 24 mm wheels, ~2.1 kg (estimated)</dd>
+      <dt>Drive</dt><dd>2 × M3508 back to back on one axis, 2 × C620, 6S battery</dd>
+      <dt>Center of mass</dt><dd>~22 mm above the axle; the skirt touches down at 25.8° tilt</dd>
+      <dt>Margin</dt><dd>A hard 25° acceleration needs 0.34 N·m per motor against 3 N·m rated, about 9×</dd>
+      <dt>Process</dt><dd>All printed; every part fits a 256 mm³ printer; silicone tires cast in printed molds</dd>
+    </dl>
+    <div>
+      <p><span class="lead">Control.</span> DJI C board with BMI088 attitude estimation and LQR state feedback. Gains come from a model built on measured mass, simulated with wheel static friction, current limits and delay, then tuned live over a wireless debugger. It <span class="hl">balances stably</span>; the firmware stops on tilt, heartbeat, wheel-speed and current faults.</p>
+    </div>
+  </div>
+  <div class="g g3">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/ball-assembly.jpg" alt="Assembly"></div><figcaption>Assembly with the shell shown transparent.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/ball-section.jpg" alt="Section"></div><figcaption>Section: motors, battery and controller layout.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/ball-fea.jpg" alt="FEA"></div><figcaption>Frame FEA under 5 g.</figcaption></figure>
+  </div>
+  <ul>
+    <li><span class="lead">Checked against the STEP, not the datasheet:</span> the listed 66.7 mm motor length leaves out the tail. In the STEP the two tails collided, so the mounting plates moved out 1.5 mm.</li>
+    <li><span class="lead">Tooling:</span> I designed 3D-printed molds and cast the silicone tires, gripped by dovetail grooves in the hubs. An M3 cross bolt through each D-bore keeps the PLA hub from slipping on the shaft.</li>
+    <li><span class="lead">Serviceable:</span> a bayonet lid (line up the notch, twist 30°), so the battery and the controller's USB are reachable without taking the robot apart.</li>
+    <li><span class="lead">What the first print taught me:</span> a crash cracked the tray at a sharp corner by the wiring window. The simulation covered 5 g of inertia but not impact, so I braced the tray with large fillets on both sides, and inner corners now get R3–R5. Taper pins would not go in because interference was checked only at the final position; now I check the whole insertion path.</li>
+  </ul>
+  <div class="g g3">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/ball-crack.jpg" alt="Cracked tray"></div><figcaption>The crack: a thin strip meeting the window at a square corner.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/ball-lid.jpg" alt="Bayonet lid"></div><figcaption>Bayonet lid, 30° twist to lock.</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/ball-mold.jpg" alt="Tire mold section"></div><figcaption>Silicone tire mold in section.</figcaption></figure>
+  </div>
+</section>
+
+<section id="arm">
+  <h2><span class="no">04</span>Six-Axis Industrial Robot Arm</h2>
+  <p class="meta">Structure and drivetrain teardown · SolidWorks · Nov – Dec 2025</p>
+  <p>I modeled a KUKA-style six-axis arm from a public 57-page drawing set (SWEDU): 3 subassemblies and about 300 parts, including a welded upper arm, a worm drive, cycloidal reducer mounts, three-layer coaxial shafts and a spur and bevel gear wrist (module 2). The point was to learn how reducers and bearings are designed into a real arm.</p>
+  <div class="g g2">
+    <figure><div class="shot"><img loading="lazy" src="assets/img/arm6-assembly.jpg" alt="Six-axis arm assembly"></div><figcaption>Assembly: worm-drive base (J1), cycloidal reducers and parallelogram linkage (J2/J3), coaxial-shaft wrist (J4–J6).</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" src="assets/img/arm6-j1.jpg" alt="J1 base section"></div><figcaption>J1 base in section: worm, worm wheel and the slewing shaft.</figcaption></figure>
+  </div>
+  <table class="joints">
+    <tr><td>J1 base</td><td>Motor → worm → Ø312 worm wheel. A thrust ball bearing carries the arm's weight and tipping moment; oil seal.</td></tr>
+    <tr><td>J2 upper arm</td><td>TVM-611 cycloidal reducer drives the welded upper arm.</td></tr>
+    <tr><td>J3 forearm</td><td>Motor and cycloidal reducer sit on the shoulder turret; a parallelogram linkage carries the drive to the elbow.</td></tr>
+    <tr><td>J4 forearm roll</td><td>Rear-mounted motor, spur gears to a Ø80 forearm tube on a large thin-section bearing.</td></tr>
+    <tr><td>J5 / J6 wrist</td><td>Motors at the back of the forearm; three-layer coaxial shafts and bevel gears drive the spherical wrist and flange.</td></tr>
+  </table>
+  <p><span class="lead">What I took from it:</span> keep mass near the base (J1–J3 drives on the turret, J4–J6 motors at the back of the forearm); every joint needs the full set of drive, reduction, radial support, axial retention, seal and end cap; fix the axes and load paths before drawing parts.</p>
+</section>
+
+<section id="tools">
+  <h2><span class="no">05</span>Tools and Workflow</h2>
+  <p class="meta">CAD automation, team standards, agentic coding</p>
+  <ul>
+    <li><span class="lead">SolidWorks API:</span> about <span class="hl">42,000 lines of Python</span> for batch modeling, assembly, interference checks, knee-angle sweeps, and drawing and screenshot output.</li>
+    <li><span class="lead">Team standards:</span> wrote the team's SolidWorks standard, designed the recruiting tests for first- and second-year students, and wrote the swerve-drive and robot-dog tutorials.</li>
+    <li><span class="lead">Agentic coding:</span> I run several Claude Code and Codex agents in parallel with Orca for code and docs. Over about six months: <span class="hl">27.3B tokens, 183,000+ requests, 32 models</span>.</li>
+  </ul>
+  <figure><div class="shot free"><img loading="lazy" src="assets/img/ccswitch-usage.webp" alt="cc-switch usage statistics"></div>
+    <figcaption>cc-switch usage log, all time (logging began late June 2026). The cost column is API list-price equivalent, not actual spend.</figcaption></figure>
+</section>
+
+<footer>
+  Pengcheng E · 2026 · <a href="https://github.com/songchengtie">github.com/songchengtie</a>
+</footer>
+
+</div>
+</body>
+</html>
